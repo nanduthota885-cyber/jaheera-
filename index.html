@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Jaheera ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fad0c4,#fbc2eb);
+overflow:hidden;
+}
+
+.card{
+width:90%;
+max-width:700px;
+background:rgba(255,255,255,0.18);
+backdrop-filter:blur(12px);
+padding:40px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 0 30px rgba(255,255,255,.4);
+color:white;
+animation:fadeIn 2s ease;
+z-index:10;
+}
+
+h1{
+font-size:50px;
+margin-bottom:15px;
+text-shadow:2px 2px 10px #ff4081;
+}
+
+h2{
+font-size:30px;
+margin-bottom:20px;
+}
+
+p{
+font-size:20px;
+line-height:1.8;
+margin-top:20px;
+}
+
+button{
+margin-top:30px;
+padding:15px 35px;
+border:none;
+border-radius:50px;
+background:#ff4081;
+color:white;
+font-size:18px;
+cursor:pointer;
+transition:.4s;
+}
+
+button:hover{
+transform:scale(1.1);
+background:#ff1744;
+}
+
+#message{
+display:none;
+margin-top:25px;
+font-size:22px;
+font-weight:bold;
+color:#fff;
+animation:fadeIn 1s;
+}
+
+.heart{
+position:absolute;
+color:#ff1744;
+font-size:20px;
+animation:float 8s linear infinite;
+opacity:.8;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh) rotate(0deg);
+opacity:0;
+}
+50%{
+opacity:1;
+}
+100%{
+transform:translateY(-120vh) rotate(360deg);
+opacity:0;
+}
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:scale(.8);
+}
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h1>🎂 Happy Birthday 🎂</h1>
+
+<h2>Dear Jaheera ❤️</h2>
+
+<p>
+May your birthday be filled with happiness,
+smiles, success, and endless beautiful memories.
+You deserve all the love and joy in the world.
+</p>
+
+<p>
+Thank you for being such an amazing person.
+Your kindness, support, and friendship make life brighter.
+I'm truly lucky to have a best friend like you.
+</p>
+
+<button onclick="showMessage()">Click Here 💝</button>
+
+<div id="message">
+🌹 You'll always have a special place in my heart as my Best Friend. 🌹<br><br>
+
+No matter where life takes us,<br>
+I'll always cherish our friendship.<br><br>
+
+✨ Happy Birthday once again, Jaheera! ✨ ❤️
+</div>
+
+</div>
+
+<script>
+function showMessage(){
+document.getElementById("message").style.display="block";
+}
+
+function createHeart(){
+const heart=document.createElement("div");
+heart.classList.add("heart");
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(20+Math.random()*30)+"px";
+heart.style.animationDuration=(5+Math.random()*5)+"s";
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},9000);
+}
+
+setInterval(createHeart,300);
+</script>
+
+</body>
+</html>
